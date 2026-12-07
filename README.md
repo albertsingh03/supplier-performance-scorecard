@@ -2,7 +2,7 @@
 
 Which suppliers are costing service, which are getting worse, and what would moving volume do? An analysis of invented purchase orders with control-chart alerts, a risk ranking and a dual-sourcing what-if.
 
-All data is generated (`src/data.py`, fixed seed): 8 suppliers, 18 months, about 3,900 order lines. A few patterns are planted on purpose (one supplier slowly degrades, one improves, one is erratic, one raises prices) so the tests can check that the analysis finds them and does not invent problems elsewhere. No real company is represented.
+All data is generated (`src/data.py`, fixed seed): 8 suppliers, 18 months, about 3,500 order lines. A few patterns are planted on purpose (one supplier slowly degrades, one improves, one is erratic, one raises prices) so the tests can check that the analysis finds them and does not invent problems elsewhere. No real company is represented.
 
 ## The business problem
 
